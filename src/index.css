@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+  
+  --color-botanical-50: #fdfcf8;
+  --color-botanical-100: #f0f4ef;
+  --color-botanical-200: #dce7d9;
+  --color-botanical-300: #b8ccb3;
+  --color-botanical-400: #8da886;
+  --color-botanical-500: #2D5A27;
+  --color-botanical-600: #24491f;
+  --color-botanical-700: #1c3818;
+  --color-botanical-800: #152b12;
+  --color-botanical-900: #0f1d0d;
+}
+
+:root {
+  --primary: #2D5A27;
+  --primary-rgb: 45, 90, 39;
+  --bg-color: #fdfcf8;
+  --text-color: #1a1a1a;
+  --card-bg: rgba(255, 255, 255, 0.7);
+  --border-color: rgba(45, 90, 39, 0.1);
+  --header-bg: rgba(253, 252, 248, 0.8);
+}
+
+.dark {
+  --bg-color: #0F170D;
+  --text-color: #fdfcf8;
+  --card-bg: rgba(20, 30, 20, 0.7);
+  --border-color: rgba(253, 252, 248, 0.1);
+  --header-bg: rgba(15, 23, 13, 0.8);
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  @apply antialiased transition-colors duration-300;
+}
+
+.serif {
+  font-family: var(--font-serif);
+}
+
+.bg-primary {
+  background-color: var(--primary);
+}
+
+.text-primary {
+  color: var(--primary);
+}
+
+.border-primary {
+  border-color: var(--primary);
+}
+
+.bg-app {
+  background-color: var(--bg-color);
+}
+
+.text-app {
+  color: var(--text-color);
+}
+
+.bg-card-app {
+  background-color: var(--card-bg);
+}
+
+.border-app {
+  border-color: var(--border-color);
+}
+
+.bg-header-app {
+  background-color: var(--header-bg);
+}
+
+/* Premium Ultra Animations */
+@keyframes steam {
+  0% { transform: translateY(0) scale(1); opacity: 0; }
+  50% { opacity: 0.3; }
+  100% { transform: translateY(-20px) scale(1.5); opacity: 0; }
+}
+
+.animate-steam {
+  animation: steam 3s infinite ease-out;
+}
+
+@keyframes bubble {
+  0% { transform: translateY(0); opacity: 0; }
+  20% { opacity: 0.6; }
+  100% { transform: translateY(-40px); opacity: 0; }
+}
+
+.animate-bubble {
+  animation: bubble 4s infinite ease-in;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

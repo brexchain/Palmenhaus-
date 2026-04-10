@@ -1,0 +1,7 @@
+{
+  "name": "Remix: Palmenhaus Digital Menu",
+  "description": "Ein exklusives digitales Bestellerlebnis im Palmenhaus. Genießen Sie unsere Auswahl in botanischer Atmosphäre, unterstützt durch modernste Technologie.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
